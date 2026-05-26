@@ -11,6 +11,7 @@ redirect_from:
 
 Papers and Preprints
 ======
+*  [A Nilpotence Theorem for Rational Rigid 2-Rings of Moderate Growth](https://arxiv.org/abs/2605.24637)
 *  [Geometric Points in Tensor Triangular Geometry](https://arxiv.org/abs/2603.25664) joint with Tobias Barthel and Maxime Ramzi
 *  [Towards the Nerves of Steel Conjecture](https://arxiv.org/abs/2410.06320)- Journal of Algebra, [temporary free share link](https://authors.elsevier.com/a/1llEd4%7EFPMJ3I), [permanent journal link](https://www.sciencedirect.com/science/article/abs/pii/S0021869325005010)
 *  [Special Values without Semi-Simplicity Via K-Theory](https://arxiv.org/abs/2404.18367)
