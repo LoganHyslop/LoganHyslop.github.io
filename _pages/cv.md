@@ -13,12 +13,13 @@ Papers and Preprints
 ======
 *  [A Nilpotence Theorem for Rational Rigid 2-Rings of Moderate Growth](https://arxiv.org/abs/2605.24637)
 *  [Geometric Points in Tensor Triangular Geometry](https://arxiv.org/abs/2603.25664) joint with Tobias Barthel and Maxime Ramzi
-*  [Towards the Nerves of Steel Conjecture](https://arxiv.org/abs/2410.06320)- Journal of Algebra, [temporary free share link](https://authors.elsevier.com/a/1llEd4%7EFPMJ3I), [permanent journal link](https://www.sciencedirect.com/science/article/abs/pii/S0021869325005010)
-*  [Special Values without Semi-Simplicity Via K-Theory](https://arxiv.org/abs/2404.18367)
-*  [Whitehead Filtrations for Computations in Topological Hochschild Homology](http://arxiv.org/abs/2311.06717)- to appear in Algebraic and Geometric Topology
+*  [Towards the Nerves of Steel Conjecture](https://arxiv.org/abs/2410.06320)- Journal of Algebra,  [permanent journal link](https://www.sciencedirect.com/science/article/abs/pii/S0021869325005010)
+*  [Special Values without Semi-Simplicity Via K-Theory](https://arxiv.org/abs/2404.18367) - to appear in Annals of K-Theory
+*  [Whitehead Filtrations for Computations in Topological Hochschild Homology](http://arxiv.org/abs/2311.06717)- Algebraic and Geometric Topology, [permanent journal link](https://msp.org/agt/2026/26-7/p05.xhtml)
 
 Invited Talks
 ======
+* September 28, 2026, Johns Hopkins University Topology Seminar - Spoke on my paper Geometric Points in Tensor Triangular Geometry (jt with Barthel and Ramzi)
 * March 16, 2026, University of Copenhagen Algebra/Topology Seminar - Spoke on my paper Geometric Points in Tensor Triangular Geometry (jt with Barthel and Ramzi)
 * February 3, 2026, University of Warwick Algebraic Topology Seminar - Spoke on my paper Geometric Points in Tensor Triangular Geometry (jt with Barthel and Ramzi)
 * January 30, 2026, University of Bordeaux Number Theory Seminar - Spoke on my paper [Special Values without Semi-Simplicity Via K-Theory](https://arxiv.org/abs/2404.18367)
