@@ -8,7 +8,8 @@ redirect_from:
 ---
 
 
-**Upcoming Travel**
+## Upcoming Travel
+
 I will be in Bonn again January 12-24, then tentatively Bordeaux for a week, then the University of Warwick, then Belfast, and then Copenhagen from February 8 until the end of March.
 
 <!--
@@ -18,7 +19,8 @@ I will be in Bonn again January 12-24, then tentatively Bordeaux for a week, the
 -->
 
 
-**Misc List of Collaborators**
+## Collaborators
+
 [Tobias Barthel](https://sites.google.com/view/tobiasbarthel/home), [Maxime Ramzi](https://sites.google.com/view/maxime-ramzi-en/home)
 
 

@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Logan Hyslop"
 title_separator          : "|"
 name                     : &name "Logan Hyslop"
-description              : &description "Hello there.  My name is Logan Hyslop,  I am currently a second year undergraduate at UCLA, and this is my webpage.  I am broadly interested in math, more specifically in different flavors of abstract nonsense."
+description              : &description "Logan Hyslop is a mathematics PhD student at Harvard working on tensor triangular geometry."
 url                      : https://LoganHyslop.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "LoganHyslop/LoganHyslop.github.io"
@@ -75,8 +75,8 @@ analytics:
 author:
   name             : "Logan Hyslop"
   avatar           : "Profile.jpg"
-  bio              : "Aspiring mathematician"
-  location         : "UCLA"
+  bio              : "Mathematics PhD student"
+  location         : "Harvard University"
   employer         :
   googlescholar    :
   email            : "loganrhyslop@gmail.com"

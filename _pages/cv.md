@@ -9,16 +9,16 @@ redirect_from:
 
 {% include base_path %}
 
-Papers and Preprints
-======
-*  [A Nilpotence Theorem for Rational Rigid 2-Rings of Moderate Growth](https://arxiv.org/abs/2605.24637)
-*  [Geometric Points in Tensor Triangular Geometry](https://arxiv.org/abs/2603.25664) joint with Tobias Barthel and Maxime Ramzi
-*  [Towards the Nerves of Steel Conjecture](https://arxiv.org/abs/2410.06320)- Journal of Algebra,  [permanent journal link](https://www.sciencedirect.com/science/article/abs/pii/S0021869325005010)
-*  [Special Values without Semi-Simplicity Via K-Theory](https://arxiv.org/abs/2404.18367) - to appear in Annals of K-Theory
-*  [Whitehead Filtrations for Computations in Topological Hochschild Homology](http://arxiv.org/abs/2311.06717)- Algebraic and Geometric Topology, [permanent journal link](https://msp.org/agt/2026/26-7/p05.xhtml)
+## Papers and Preprints
 
-Invited Talks
-======
+*  [A Nilpotence Theorem for Rational Rigid 2-Rings of Moderate Growth](https://arxiv.org/abs/2605.24637)
+*  [Geometric Points in Tensor Triangular Geometry](https://arxiv.org/abs/2603.25664) — joint with Tobias Barthel and Maxime Ramzi
+*  [Towards the Nerves of Steel Conjecture](https://arxiv.org/abs/2410.06320) — [*Journal of Algebra*](https://www.sciencedirect.com/science/article/abs/pii/S0021869325005010)
+*  [Special Values without Semi-Simplicity Via K-Theory](https://arxiv.org/abs/2404.18367) — to appear in *Annals of K-Theory*
+*  [Whitehead Filtrations for Computations in Topological Hochschild Homology](http://arxiv.org/abs/2311.06717) — [*Algebraic and Geometric Topology*](https://msp.org/agt/2026/26-7/p05.xhtml)
+
+## Invited Talks
+
 * September 28, 2026, Johns Hopkins University Topology Seminar - Spoke on my paper Geometric Points in Tensor Triangular Geometry (jt with Barthel and Ramzi)
 * March 16, 2026, University of Copenhagen Algebra/Topology Seminar - Spoke on my paper Geometric Points in Tensor Triangular Geometry (jt with Barthel and Ramzi)
 * February 3, 2026, University of Warwick Algebraic Topology Seminar - Spoke on my paper Geometric Points in Tensor Triangular Geometry (jt with Barthel and Ramzi)
@@ -29,8 +29,8 @@ Invited Talks
 * November 6, 2024 University of Toronto Algebraic Geometry Seminar- Spoke on my paper A Nygaard Approach to Values of Zeta Functions of Schemes over Finite Fields
 * September 4, 2024 University of Maryland College Park Number Theory and Representation Theory Seminar- Spoke on my paper  A Nygaard Approach to Values of Zeta Functions of Schemes over Finite Fields
 
-Organizational
-======
+## Organizational
+
   *  For Fall 2025, [Matthew Niemiro](https://niemiro.dev/) and I are organizing [Babytop](https://www.freeloop.space/babytop/) on trace methods.
   * Together with [Thomas Brazelton](https://tbrazel.github.io/), I am organizing [Juvitop](https://tbrazel.github.io/juvitop/index.html) for Fall 2025 on the Bloch-Kato conjecture.
   *  [Jas Singh](https://www.math.ucla.edu/~jas/) and I are organizing the [Winter 2024 algebra learning seminar](https://www.math.ucla.edu/~jas/seminars/motivic-cohomology-W24/index.html) on intersection theory and motivic cohomology.
@@ -46,16 +46,16 @@ https://www.math.ucla.edu/~zmb/) and I organized the [UCLA number theory learnin
 <!--  * During Fall 2022, I organized a reading group on the first chapter of Lurie's Higher Algebra together with some friends at my school. -->
 
 
-Teaching
-======
+## Teaching
+
   * In July 2024, I was a teaching assistant for [Alexander Merkurjev](https://www.math.ucla.edu/~merkurev/)'s graduate summer school mini-course at the Park City Mathematics Institute.
 
-Development
-======
+## Development
+
   * During August 2025, I was a visiting student at the MPIM in Bonn.
 
-Education
-======
+## Education
+
 * B.S. in Mathematics, UCLA, 2025
 
 
