@@ -8,14 +8,14 @@ redirect_from:
 ---
 
 
-Participating Seminar Talks
-======
+## Participating Seminar Talks
+
  * 03/05/2024:  Spoke in the UCLA participating number theory seminar about how Drinfeld modules can be realized as a special case of shtukas.
  * 03/06/2024:  Spoke in the [UCLA participating algebra seminar](https://www.math.ucla.edu/~jas/seminars/motivic-cohomology-W24/index.html) on how the existence of a motivic t-structure implies Grothendieck's standard conjectures.
  * 02/02/2024:  I gave a talk about Hochschild homology and topological Hochschild homology in the [UCLA participating algebraic topology seminar](/Winter24AT/).
  * 01/19/2024:  I gave the introduction and overview talk for the [UCLA participating algebraic topology seminar](/Winter24AT/).
  * 01/10/2024: I gave the introduction and overview talk for the [UCLA participating algebra seminar](https://www.math.ucla.edu/~jas/seminars/motivic-cohomology-W24/index.html).
- * 12/13/2023: To close out our [participating algebraic topology seminar](/Fall2023AT/), I spoke about how one can use techniques from [Burklund-Pstragowski](https://arxiv.org/pdf/2305.08231.pdf) to determine the E_2 page of a Z-based Adams spectral sequence.
+ * 12/13/2023: To close out our [participating algebraic topology seminar](/Fall23AT/), I spoke about how one can use techniques from [Burklund-Pstragowski](https://arxiv.org/pdf/2305.08231.pdf) to determine the E_2 page of a Z-based Adams spectral sequence.
  * 11/29/2023: In UCLA's participating algebra seminar, I [spoke](https://www.youtube.com/watch?v=JoVjkdEtf8M) about perverse sheaves.
  * 10/13/2023: I talked about the Chekanov-Eliashberg DGA of Legendrian knots in the [UCLA participating topology seminar](https://www.romakrut.com/lch-seminar).
  * 06/07/2023: Gave the concluding talk in the UCLA participating number theory seminar, discussing Topological Hochschild Homology and Integral p-adic Hodge Theory, and how to compute the p-completed algebraic K-theory of quasiregular semiperfectoid rings.

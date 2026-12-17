@@ -1,0 +1,119 @@
+/* Layout shared by the masthead, reading column and footer. */
+.masthead__inner-wrap,
+#main,
+.page__footer footer {
+  max-width: 64rem;
+  padding-right: 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.masthead__menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem clamp(1rem, 5vw, 4rem);
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem clamp(0.8rem, 2.5vw, 2rem);
+  }
+
+  a {
+    display: block;
+    color: $masthead-link-color;
+    padding: 0.35rem 0;
+  }
+
+  a:hover,
+  a[aria-current="page"] {
+    color: $masthead-link-color-hover;
+    text-decoration: underline;
+    text-underline-offset: 0.32em;
+    text-decoration-thickness: 2px;
+  }
+
+  .masthead__home {
+    font: bold 1.3rem/1.25 $serif;
+  }
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid $link-color;
+  outline-offset: 3px;
+}
+
+.author__avatar {
+  width: 3.25rem;
+  vertical-align: middle;
+
+  @include breakpoint($large) {
+    width: 100%;
+    max-width: 9rem;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    padding: 0;
+    border: 1px solid $border-color;
+  }
+}
+
+.author__content {
+  vertical-align: middle;
+}
+
+.page__title,
+.page__content h2,
+.archive > h2 {
+  font-family: $serif;
+  font-weight: normal;
+}
+
+.page__title {
+  margin-bottom: 0.65em;
+  font-size: 2.1rem;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.page__content,
+.archive {
+  line-height: 1.65;
+
+  > p, > ul, > ol, > h2 {
+    max-width: 40rem;
+  }
+
+  > ul, > ol {
+    padding-left: 1.35em;
+  }
+
+  a {
+    text-underline-offset: 0.16em;
+  }
+}
+
+.page__content h2,
+.archive > h2 {
+  margin: 1.65em 0 0.6em;
+  padding-bottom: 0.28em;
+  border-bottom: 1px solid $border-color;
+  font-size: 1.45rem;
+}
+
+.page__footer {
+  color: #50605a;
+  background: #f0f2ed;
+  border-color: $border-color;
+
+  footer {
+    margin-top: 0;
+    padding-top: 1.15rem;
+    padding-bottom: 1.15rem;
+  }
+}

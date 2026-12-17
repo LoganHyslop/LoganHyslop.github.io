@@ -8,11 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-Hello, my name is Logan Hyslop, I like math.  I am a PhD student at Harvard, where I am currently advised by [Mike Hopkins](https://people.math.harvard.edu/~mjh/).  Before this I was at UCLA, where I was advised by [Paul Balmer](https://www.math.ucla.edu/~balmer).
+Hello, my name is Logan Hyslop. I like math. I’m a PhD student at Harvard, advised by [Mike Hopkins](https://people.math.harvard.edu/~mjh/). Before that, [Paul Balmer](https://www.math.ucla.edu/~balmer) was my advisor at UCLA.
 
 ## Interests
 
-Most of my current research is focused on free constructions in tensor triangular geometry, but I am also interested in trace methods/algebraic K-theory, p-adic geometry, and most sorts of areas where algebraic abstract nonsense can be applied as the main tools to study interesting mathematical questions.
+Most of my current research focuses on free constructions in tensor triangular geometry. I’m also interested in trace methods, algebraic K-theory, p-adic geometry, and most places where algebraic abstract nonsense helps answer interesting mathematical questions.
 
 
 <!--
