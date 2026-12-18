@@ -50,6 +50,18 @@ atom_feed:
   path                   : # blank (default) uses feed.xml
 
 # SEO Related
+# Metadata only; these values do not change the visible homepage heading.
+seo:
+  title: "Logan Hyslop | Mathematics PhD Student at Harvard"
+  description: "Logan Hyslop is a mathematics PhD student at Harvard University researching tensor triangular geometry, algebraic K-theory, trace methods, and p-adic geometry."
+  affiliation: "Harvard University"
+  research_interests:
+    - "Tensor triangular geometry"
+    - "Algebraic K-theory"
+    - "Trace methods"
+    - "p-adic geometry"
+  portrait_width: 512
+  portrait_height: 512
 google_site_verification : "dB4viAuxqZdr9yt7wQtlMiq0-sTl1FL6qamyRvxUgI8"
 bing_site_verification   : "4F358E347F1D4EF7183539FED1BBFD8C"
 alexa_site_verification  :
