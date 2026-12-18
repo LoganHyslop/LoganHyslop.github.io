@@ -8,9 +8,16 @@ redirect_from:
 ---
 
 
-## Upcoming Travel
+## Recent Academic Travel
 
-I will be in Bonn again January 12-24, then tentatively Bordeaux for a week, then the University of Warwick, then Belfast, and then Copenhagen from February 8 until the end of March.
+* September 2026: Johns Hopkins University
+* March 2026: University of Copenhagen
+* February 2026: University of Warwick
+* January 2026: University of Bordeaux
+* January 2026: University of Wuppertal
+* August 2025: Max Planck Institute for Mathematics, Bonn (visiting student)
+
+For further details on invited talks, see my [CV](/cv/).
 
 <!--
 * July 2023: [IHES Summer School on Algebraic K-Theory](https://indico.math.cnrs.fr/event/8837/)
